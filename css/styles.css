@@ -23,6 +23,23 @@
   --font-serif: 'Playfair Display', serif;
 }
 
+/* Skip link — invisible unless keyboard focused */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--blue);
+  color: var(--white);
+  padding: 12px 20px;
+  font-weight: 600;
+  z-index: 9999;
+  border-radius: 0 0 8px 0;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
